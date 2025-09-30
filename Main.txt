@@ -1,0 +1,24 @@
+What Needs Work
+
+-Responsiveness – Layout may break on small screens (need media queries).
+
+-Consistency – Class naming (Btn.Primary) should follow common lowercase-dash style.
+
+-Color Contrast – Light blue text on white background is hard to read; better to keep highlight blue only for accents.
+
+-Navigation Bar – Fixed height + extra padding can cause alignment issues.
+
+-Global Styles – Missing universal box-sizing reset (* { box-sizing: border-box})
+
+
+How to Level Up to 9–10/10
+
+-Add media queries for responsive design.
+
+-Improve color contrast (dark gray for body text, keep accent color only for highlights/links).
+
+-Add a mobile nav menu (hamburger toggle).
+
+-Add animations (fade-in hero text, subtle image hover).
+
+-Consider section backgrounds (slight gradient or alternating colors) for separation.

@@ -1,0 +1,168 @@
+body{
+    box-sizing: border-box;
+    background-color: white;
+    font-family: 'Inter', sans-serif;
+
+}
+/*Header Section of my web page*/
+nav{
+    background-color: black;
+    height: 50px;
+    width: auto;
+    border-radius: 30px;
+    margin-top: 20px;
+}
+.nav-list{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom:20px;
+}
+.nav-list a{
+    color: white;
+    padding: 20px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+}
+/*Home section of my webpage*/
+#Home{
+    background-color: white;
+    height: 100vh;
+    margin-top: 20px;
+    text-align: center;
+}
+#Home .Container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#Home .Container .Content{
+     max-width: 700px;
+}
+#Home h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+#Home .Container .Content .Highlight{
+    color: blue;
+}
+#Home .Container .Content p{
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    color:blue ;
+
+}
+#Home .Container .Content .Home-btn{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+#Home .Container .Content .Home-btn .Btn{
+    padding: 0.8rem 1.5rem;
+    border-radius: 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#Home .Container .Content .Home-btn .Btn.Primary {
+  background: black;
+  color:white;
+}
+
+#Home .Container .Content .Home-btn .Btn.Primary:hover {
+  background: white;
+  color: black;
+}
+
+#Home .Container .Content .Home-btn .Btn.Secondary {
+  border: 2px solid black;
+  color: black;
+}
+
+#Home .Container .Content .Home-btn .Btn.Secondary:hover {
+  background: black;
+  color:white;
+}
+
+.Profile-pic{
+    height: 500px;
+    width: auto;
+    border-radius: 530px;
+    padding: 20px;
+}
+/*About Me Section Page*/
+#About-me{
+    background-color: black;
+    height: 100vh;
+    color: white;
+    max-width: 1400px;
+    margin: 60px auto;
+    padding: 30px;
+    background:black;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+#About-me img{
+    height: 500px;
+    width: 500px;
+    border-radius: 100px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+#About-me .Content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#About-me .Content h1{
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+#About-me .Content p{
+     margin-bottom: 15px;
+      font-size: 1.1rem;
+}
+#About-me .Content h2{
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+#About-me .Content ul{
+    margin: 15px 0;
+    padding-left: 20px;
+ }
+#About-me .Content ul li {
+    margin-bottom: 8px;
+}
+#About-me .About-btn{
+    margin-top: 30px;
+    text-align: center;
+}
+#About-me .About-btn a {
+    text-decoration: none;
+    color:black;
+    background:white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+#About-me .Content .About-btn .contact a:hover {
+   background: #444;
+}
